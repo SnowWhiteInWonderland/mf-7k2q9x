@@ -1,0 +1,1 @@
+import{Y as e}from"./index-DLmrVr8R.js";var t={long:`Покупка`,short:`Продажа`},n={stop:`по стопу`,take:`по тейку`,manual:`вручную`},r=t=>`${e(t.slice(0,10))}, ${t.slice(11,16)}`;function i(){let e=new Date;return new Date(e.getTime()-e.getTimezoneOffset()*6e4).toISOString().slice(0,16)}var a=e=>(e??``).replace(`.`,`,`);export{a,i,t as n,r,n as t};
